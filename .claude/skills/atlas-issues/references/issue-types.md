@@ -47,7 +47,8 @@ Titles below are exactly what the workflows write (`.github/workflows/atlas-sync
   Atlas's own release source (upstream deleted `github.rs`, `signed.rs` and `LAUNCHER_REPO`) and `own-keys` with
   `launcher/atlas-release-keys.txt`; `choose-jar` conflicted in `cli.rs` and `docs/launcher-commands.md`,
   `own-install` in `lib.rs` (beside `atlas_release_source`) and its `releases_page` lost `LAUNCHER_REPO`, and the
-  Atlas section of `AGENTS.md` sits above upstream's new heading `# Horizon`.
+  Atlas section of `AGENTS.md` sits above upstream's new heading `# Horizon`. Issue #36's failed rebase to
+  `launcher@0.2.125` is superseded by that newer base; do not rebase the current stack backward to resolve it.
 
 ### `Sync to launcher@X.Y.Z failed: the rebase did not start or finish`
 - **Cause:** the rebase failed without naming a conflicting patch (a missing ref, a dirty tree, a git error).
